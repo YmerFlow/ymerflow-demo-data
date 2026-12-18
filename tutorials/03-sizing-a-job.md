@@ -32,6 +32,8 @@ iteration ~25–30 but ran to 50 anyway. Per-iteration cost: ~5 s at 500 soundin
 (`n_cpu`); more cores help until you hit what the node has free (≈25 of 28 on the default
 cluster). Beyond the node, more requested CPU just makes the job harder to schedule.
 
+[Inverting one line](https://ymerflow.org/docs/benchmarks/inversion-line.html) measures this on Tutorial 2's line: where the time goes between the forward computations, the Jacobian builds and single-core work, and how it falls as workers are added.
+
 ## Measured runs — use these as anchors
 
 | soundings | layers | CPU req | RAM req | peak RAM | iterations | wall time | fit (rmse_d) |
